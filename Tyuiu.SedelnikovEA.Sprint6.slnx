@@ -9,4 +9,34 @@
     <Project Path="Tyuiu.SedelnikovEA.Sprint6.Task1.V17.Test/Tyuiu.SedelnikovEA.Sprint6.Task1.V17.Test.csproj" />
     <Project Path="Tyuiu.SedelnikovEA.Sprint6.Task1.V17/Tyuiu.SedelnikovEA.Sprint6.Task1.V17.csproj" />
   </Folder>
+  <Folder Name="/Task2/">
+    <Project Path="Tyuiu.SedelnikovEA.Sprint6.Task2.V29.Lib/Tyuiu.SedelnikovEA.Sprint6.Task2.V29.Lib.csproj" />
+    <Project Path="Tyuiu.SedelnikovEA.Sprint6.Task2.V29.Test/Tyuiu.SedelnikovEA.Sprint6.Task2.V29.Test.csproj" />
+    <Project Path="Tyuiu.SedelnikovEA.Sprint6.Task2.V29/Tyuiu.SedelnikovEA.Sprint6.Task2.V29.csproj" />
+  </Folder>
+  <Folder Name="/Task3/">
+    <Project Path="Tyuiu.SedelnikovEA.Sprint6.Task3.V13.Lib/Tyuiu.SedelnikovEA.Sprint6.Task3.V13.Lib.csproj" />
+    <Project Path="Tyuiu.SedelnikovEA.Sprint6.Task3.V13.Test/Tyuiu.SedelnikovEA.Sprint6.Task3.V13.Test.csproj" />
+    <Project Path="Tyuiu.SedelnikovEA.Sprint6.Task3.V13/Tyuiu.SedelnikovEA.Sprint6.Task3.V13.csproj" />
+  </Folder>
+  <Folder Name="/Task4/">
+    <Project Path="Tyuiu.SedelnikovEA.Sprint6.Task4.V12.Lib/Tyuiu.SedelnikovEA.Sprint6.Task4.V12.Lib.csproj" />
+    <Project Path="Tyuiu.SedelnikovEA.Sprint6.Task4.V12.Test/Tyuiu.SedelnikovEA.Sprint6.Task4.V12.Test.csproj" />
+    <Project Path="Tyuiu.SedelnikovEA.Sprint6.Task4.V12/Tyuiu.SedelnikovEA.Sprint6.Task4.V12.csproj" />
+  </Folder>
+  <Folder Name="/Task5/">
+    <Project Path="Tyuiu.SedelnikovEA.Sprint6.Task5.V26.Lib/Tyuiu.SedelnikovEA.Sprint6.Task5.V26.Lib.csproj" />
+    <Project Path="Tyuiu.SedelnikovEA.Sprint6.Task5.V26.Test/Tyuiu.SedelnikovEA.Sprint6.Task5.V26.Test.csproj" />
+    <Project Path="Tyuiu.SedelnikovEA.Sprint6.Task5.V26/Tyuiu.SedelnikovEA.Sprint6.Task5.V26.csproj" />
+  </Folder>
+  <Folder Name="/Task6/">
+    <Project Path="Tyuiu.SedelnikovEA.Sprint6.Task6.V10.Lib/Tyuiu.SedelnikovEA.Sprint6.Task6.V10.Lib.csproj" />
+    <Project Path="Tyuiu.SedelnikovEA.Sprint6.Task6.V10.Test/Tyuiu.SedelnikovEA.Sprint6.Task6.V10.Test.csproj" />
+    <Project Path="Tyuiu.SedelnikovEA.Sprint6.Task6.V10/Tyuiu.SedelnikovEA.Sprint6.Task6.V10.csproj" />
+  </Folder>
+  <Folder Name="/Task7/">
+    <Project Path="Tyuiu.SedelnikovEA.Sprint6.Task7.V3.Lib/Tyuiu.SedelnikovEA.Sprint6.Task7.V3.Lib.csproj" />
+    <Project Path="Tyuiu.SedelnikovEA.Sprint6.Task7.V3.Test/Tyuiu.SedelnikovEA.Sprint6.Task7.V3.Test.csproj" />
+    <Project Path="Tyuiu.SedelnikovEA.Sprint6.Task7.V3/Tyuiu.SedelnikovEA.Sprint6.Task7.V3.csproj" />
+  </Folder>
 </Solution>
